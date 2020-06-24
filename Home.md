@@ -2,6 +2,7 @@
 
 Not much here yet, but hopefully that will change as more people start using DIXY!
 
++ [DIXY Assembly Instruction Set Reference](Instruction-Set)
 
 ## Miscellaneous things for DIXY users
 
